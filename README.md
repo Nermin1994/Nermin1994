@@ -2,6 +2,12 @@
 Already done:
 [![Boot.dev Introduction to Python Course certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/409f430e-d0cc-4df7-8c5f-5b0272accb81.jpeg?v=1791658669)](https://www.boot.dev/certificates/409f430e-d0cc-4df7-8c5f-5b0272accb81)
 
+[![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/38e3e3a2-d3b4-4738-85f9-0978c2d9734c)](https://www.boot.dev/certificates/38e3e3a2-d3b4-4738-85f9-0978c2d9734c)
+
+[![Boot.dev Learn Git certificate](https://api.boot.dev/v1/static/certificate/43af6186-036a-415e-99f3-c00c449683e0)](https://www.boot.dev/certificates/43af6186-036a-415e-99f3-c00c449683e0)
+
+[![Boot.dev Learn Object Oriented Programming in Python certificate](https://api.boot.dev/v1/static/certificate/45444e29-885a-4899-b1f5-8dcb77a8671f)](https://www.boot.dev/certificates/45444e29-885a-4899-b1f5-8dcb77a8671f)
+
 <!--
 **Nermin1994/Nermin1994** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
